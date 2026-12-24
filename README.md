@@ -1,1 +1,0 @@
-# hamrangarmin-lab.github.io
