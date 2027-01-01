@@ -70,7 +70,7 @@
       },
       {
         "@type": "MusicRecording",
-        "@id": "https://hamrangarmin.github.io/#cheshmak",
+        "@id": "https://hamrangarmin-lab.github.io/#cheshmak",
         "name": "Cheshmak",
         "byArtist": {
           "@id": "https://hamrangarmin-lab.github.io/#artist"
@@ -147,7 +147,8 @@
     }
 
     .nav a:hover,
-    .social a:hover {
+    .social a:hover,
+    .bio-links a:hover {
       color: var(--accent);
     }
 
@@ -253,6 +254,20 @@
       color: var(--accent);
       font-size: 19px;
       margin: 28px 0 12px;
+    }
+
+    .bio-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin: 12px 0 22px;
+    }
+
+    .bio-links a {
+      color: var(--accent);
+      direction: ltr;
+      text-decoration: underline;
+      text-underline-offset: 4px;
     }
 
     .english {
@@ -465,14 +480,12 @@
 
         <p>برای دنبال کردن فعالیت‌ها و آثار آرمین آلکاپون از صفحات رسمی زیر بازدید کنید.</p>
 
-        <p>Instagram</p>
-        <p>Telegram</p>
-        <p>SoundCloud</p>
-        <p>Bandcamp</p>
-
-        <p>© 2026 ARMIN ALCAPON</p>
-
-        <p>تمام حقوق محفوظ است.</p>
+        <div class="bio-links">
+          <a href="https://www.instagram.com/armin_alcaponm/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://t.me/Rapcapon" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a href="https://soundcloud.com/armin-hamrang" target="_blank" rel="noopener noreferrer">SoundCloud</a>
+          <a href="https://arminalcapon.bandcamp.com/" target="_blank" rel="noopener noreferrer">Bandcamp</a>
+        </div>
 
       </div>
 
@@ -601,7 +614,7 @@
 
 <footer>
   <div class="container">
-    © 2027 ARMIN ALCAPON — Official Website
+    © 2026 ARMIN ALCAPON — Official Website
     <br>
     Armin Hamrang | آرمین همرنگ
     <br>
