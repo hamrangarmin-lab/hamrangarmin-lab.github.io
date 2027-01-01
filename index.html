@@ -6,9 +6,10 @@
 
   <title>ARMIN ALCAPON | آرمین همرنگ | وب‌سایت رسمی</title>
 
-  <meta name="description" content="وب‌سایت رسمی ARMIN ALCAPON، آرمین همرنگ؛ هنرمند مستقل رپ فارسی. معرفی آثار، موسیقی، بیوگرافی و شبکه‌های اجتماعی.">
+  <meta name="description" content="وب‌سایت رسمی ARMIN ALCAPON، آرمین همرنگ؛ هنرمند مستقل رپ فارسی. زندگی‌نامه کامل، آثار موسیقی، قطعه چشمک و شبکه‌های اجتماعی رسمی.">
   <meta name="author" content="ARMIN ALCAPON">
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#090909">
 
   <link rel="canonical" href="https://hamrangarmin-lab.github.io/">
 
@@ -17,12 +18,11 @@
   <meta property="og:description" content="Official website of ARMIN ALCAPON (Armin Hamrang), independent Persian rap artist.">
   <meta property="og:url" content="https://hamrangarmin-lab.github.io/">
   <meta property="og:site_name" content="ARMIN ALCAPON">
+  <meta property="og:locale" content="fa_IR">
 
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="ARMIN ALCAPON | Official Website">
   <meta name="twitter:description" content="Official website of ARMIN ALCAPON, also known as Armin Hamrang.">
-
-  <meta name="theme-color" content="#090909">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -70,13 +70,15 @@
       },
       {
         "@type": "MusicRecording",
+        "@id": "https://hamrangarmin.github.io/#cheshmak",
         "name": "Cheshmak",
         "byArtist": {
           "@id": "https://hamrangarmin-lab.github.io/#artist"
         },
         "datePublished": "2022",
         "duration": "PT2M34S",
-        "url": "https://arminalcapon.bandcamp.com/track/cheshmak"
+        "url": "https://arminalcapon.bandcamp.com/track/cheshmak",
+        "genre": "Persian Hip Hop"
       }
     ]
   }
@@ -236,22 +238,32 @@
       padding: 25px;
     }
 
-    .bio-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 20px;
-    }
-
-    .bio-grid p {
+    .bio-content {
       color: var(--muted);
       font-size: 15px;
+      line-height: 2.2;
+    }
+
+    .bio-content p {
+      margin-bottom: 18px;
+      text-align: justify;
+    }
+
+    .bio-content h3 {
+      color: var(--accent);
+      font-size: 19px;
+      margin: 28px 0 12px;
     }
 
     .english {
       direction: ltr;
       text-align: left;
       font-family: Arial, sans-serif;
-      line-height: 1.8;
+      line-height: 1.9;
+    }
+
+    .english p {
+      margin-bottom: 15px;
     }
 
     .track {
@@ -332,7 +344,6 @@
         margin: 0 7px;
       }
 
-      .bio-grid,
       .identity {
         grid-template-columns: 1fr;
       }
@@ -391,42 +402,96 @@
   <section id="about">
     <div class="container">
 
-      <h2 class="section-title">درباره هنرمند</h2>
+      <h2 class="section-title">زندگی‌نامه آرمین همرنگ | ARMIN ALCAPON</h2>
 
-      <div class="bio-grid">
+      <div class="card bio-content">
 
-        <div class="card">
-          <p>
-            آرمین آلکاپون با نام واقعی آرمین همرنگ،
-            هنرمند مستقل رپ فارسی و متولد ۲۸ آذر ۱۳۷۴
-            در تهران است. او در جنوب تهران رشد کرده و
-            تجربه‌های زندگی، احساسات، عشق، چالش‌های شخصی
-            و واقعیت‌های اجتماعی از موضوعات حاضر در آثار او هستند.
-          </p>
+        <p>آرمین همرنگ، متولد ۲۸ آذر ۱۳۷۴ در تهران، شناخته‌شده با نام هنری ARMIN ALCAPON، از چهره‌های مستقل موسیقی رپ فارسی است که مسیر زندگی‌اش را از جنوب تهران آغاز کرد و امروز ساکن غرب تهران است.</p>
 
-          <p style="margin-top:15px">
-            موسیقی او بازتابی از نگاه شخصی‌اش به زندگی،
-            فرهنگ خیابانی و تجربه‌های انسانی است.
-          </p>
-        </div>
+        <p>داستان زندگی او از سال‌های کودکی در جنوب تهران شروع شد؛ جایی که دوران نوجوانی‌اش با ورزش، هیجان و تجربه‌های متفاوت گره خورد.</p>
 
-        <div class="card english" lang="en">
-          <p>
-            ARMIN ALCAPON, whose real name is Armin Hamrang,
-            is an independent Iranian Persian rap artist,
-            born on December 19, 1995, in Tehran, Iran.
-          </p>
+        <p>او در نوجوانی فوتبال را در پست دروازه‌بانی دنبال می‌کرد و در کنار آن علاقه زیادی به ورزش‌های رزمی، به‌ویژه کیک‌بوکسینگ و MMA داشت. این علاقه تا جایی پیش رفت که در مسابقات زیرزمینی نیز شرکت کرد. سال‌هایی پر از هیجان، تجربه و اتفاقاتی که بخشی از شخصیت جسور او را شکل دادند.</p>
 
-          <p style="margin-top:15px">
-            Raised in South Tehran, his music reflects
-            real-life experiences, street culture, emotions,
-            love, personal struggles, and social realities.
-            Through his independent Persian hip-hop style,
-            he expresses his thoughts and perspective on life.
-          </p>
-        </div>
+        <p>آرمین در سال ۱۳۹۲ راهی خدمت سربازی شد. پس از پایان خدمت، کم‌کم مسیر موسیقی را جدی‌تر دنبال کرد. در سال‌های ۱۳۹۳، ۱۳۹۴ و ۱۳۹۵ به‌صورت پراکنده ترک‌هایی منتشر می‌کرد و قدم‌های ابتدایی خود را در دنیای رپ فارسی برمی‌داشت.</p>
+
+        <p>از سال ۱۳۹۹ انتشار آثار مستقل خود را ادامه داد؛ هرچند فعالیتش منظم نبود و معمولاً هر چهار تا پنج ماه یک‌بار اثری جدید منتشر می‌کرد. اما در سال‌های ۱۴۰۱ و ۱۴۰۲ فعالیت موسیقی او پررنگ‌تر شد و آثار بیشتری از او به گوش مخاطبان رسید.</p>
+
+        <h3>آثار موسیقی</h3>
+
+        <p>در میان آثار منتشرشده از آرمین آلکاپون می‌توان به قطعاتی مانند:</p>
+
+        <p>«چشمک»، «دیریل»، «چندشنبه»، «بگو چیه واقعیت»، «سامورایی وار»، «درد»، «دیگه دلگیرم از خودم»، «گل رازقی»، «گل کوچیک»، «بانو هایده»، «تو که مست بودی بام»، «کله‌پا» و «اعتماد» اشاره کرد.</p>
+
+        <p>او همچنین ریمیکس‌هایی از جمله «ریمیکس جمشید»، «ریمیکس رپی»، «ما مرد شدیم زودتر به ناچار»، «ریمیکس دریا»، «ریمیکس زیبای بی‌عاطفه» و «ریمیکس فرشته آسمانی» را در کارنامه هنری خود دارد.</p>
+
+        <h3>شخصیتی میان مهربانی و جسارت</h3>
+
+        <p>آرمین آلکاپون خود را هنرمندی مردمی، خاکی و عاشق مردم ایران می‌داند. روحیه مهربان و ارتباط نزدیک با مردم، در دل‌نوشته‌ها، آثار احساسی و نوشته‌های صفحه اینستاگرام او بازتاب پیدا می‌کند.</p>
+
+        <p>اما شخصیت او در موسیقی چهره دیگری هم دارد؛ چهره‌ای جسور، تند و بی‌پروا. او در آثار خود گاهی با لحنی خشن و قدرتمند ظاهر می‌شود و نشان می‌دهد که رپ برایش تنها یک موسیقی سرگرم‌کننده نیست، بلکه راهی برای بیان احساسات، دفاع از عزت نفس و نشان دادن قدرت کلام است.</p>
+
+        <p>یکی از نمونه‌های این نوع بیان را می‌توان در قطعه «بگو چیه واقعیت» شنید؛ جایی که با استفاده از کلمات و تصاویر خیابانی، فضای خاصی از زندگی و نگاه خود را روایت می‌کند.</p>
+
+        <p>آرمین همچنین توانایی اجرای سبک‌های مختلف موسیقی رپ را دارد و خود را محدود به یک قالب مشخص نمی‌کند.</p>
+
+        <h3>روزهای پرحاشیه و تجربه‌های سخت</h3>
+
+        <p>مسیر فعالیت هنری او همیشه هموار نبود. آرمین آلکاپون در دوران نوجوانی و سال‌های جوانی، تجربه‌های پرحاشیه‌ای را پشت سر گذاشت. حضور در برخی میتینگ‌های زیرزمینی موسیقی رپ، برای او همیشه بدون دردسر نبود و چند بار به دستگیری او انجامید.</p>
+
+        <p>این اتفاقات بخشی از تجربه‌های دشوار سال‌های ابتدایی زندگی و فعالیت هنری‌اش بودند؛ تجربه‌هایی که در شکل‌گیری شخصیت مستقل و نگاه متفاوت او به دنیا تأثیر داشتند.</p>
+
+        <p>او در ادامه مسیر خود با محدودیت‌ها و دشواری‌های فعالیت موسیقی زیرزمینی نیز روبه‌رو شد و تجربه مراجعه به مراجع مرتبط با وزارت فرهنگ و ارشاد را پشت سر گذاشت.</p>
+
+        <p>با وجود این فراز و نشیب‌ها، بر استقلال هنری و حفظ اصول شخصی خود تأکید داشته است.</p>
+
+        <h3>آرمین آلکاپون؛ فراتر از یک نام هنری</h3>
+
+        <p>ARMIN ALCAPON تنها یک نام هنری نیست؛ نامی است که با مجموعه‌ای از تجربه‌ها، خاطرات خیابانی، روزهای سخت، احساسات شخصی و علاقه به موسیقی شکل گرفته است.</p>
+
+        <p>او هنرمندی است که در آثارش گاهی از عشق و دلتنگی می‌گوید، گاهی از درد و واقعیت‌های زندگی و گاهی با لحنی جسورانه به دنیای رپ قدم می‌گذارد.</p>
+
+        <p>مسیر او مسیری پر از تغییر، تجربه و فراز و نشیب بوده است؛ مسیری که هنوز ادامه دارد و فصل‌های تازه‌ای از آن می‌تواند در موسیقی آینده‌اش روایت شود.</p>
+
+        <h3>مشخصات هنری</h3>
+
+        <p>نام هنری: ARMIN ALCAPON</p>
+        <p>نام فارسی: آرمین آلکاپون</p>
+        <p>نام واقعی: آرمین همرنگ</p>
+        <p>تاریخ تولد: ۲۸ آذر ۱۳۷۴</p>
+        <p>محل تولد: تهران</p>
+        <p>حوزه فعالیت: موسیقی و رپ فارسی</p>
+
+        <h3>شبکه‌های اجتماعی رسمی</h3>
+
+        <p>برای دنبال کردن فعالیت‌ها و آثار آرمین آلکاپون از صفحات رسمی زیر بازدید کنید.</p>
+
+        <p>Instagram</p>
+        <p>Telegram</p>
+        <p>SoundCloud</p>
+        <p>Bandcamp</p>
+
+        <p>© 2026 ARMIN ALCAPON</p>
+
+        <p>تمام حقوق محفوظ است.</p>
 
       </div>
+
+    </div>
+  </section>
+
+  <section id="english-biography">
+    <div class="container">
+
+      <h2 class="section-title">About ARMIN ALCAPON</h2>
+
+      <div class="card english" lang="en">
+
+        <p>
+          ARMIN ALCAPON (real name: Armin Hamrang) is an Iranian independent Persian rap artist, born on December 19, 1995, in Tehran, Iran. Raised in South Tehran, his music reflects real-life experiences, street culture, emotions, love, personal struggles, and social realities. Through his independent Persian hip-hop style, he expresses his thoughts and perspective on life.
+        </p>
+
+      </div>
+
     </div>
   </section>
 
@@ -438,22 +503,24 @@
       <div class="card track">
 
         <div>
-          <h3>Cheshmak</h3>
+          <h3>Cheshmak | چشمک</h3>
           <p>ARMIN ALCAPON · Single · 2022 · 2:34</p>
         </div>
 
         <div class="buttons">
+
           <a class="button"
              href="https://arminalcapon.bandcamp.com/track/cheshmak"
-             target="_blank" rel="noopener">
-            Bandcamp
+             target="_blank" rel="noopener noreferrer">
+            Listen on Bandcamp
           </a>
 
           <a class="button"
              href="https://soundcloud.com/armin-hamrang/cheshmak_alcapon"
-             target="_blank" rel="noopener">
-            SoundCloud
+             target="_blank" rel="noopener noreferrer">
+            Listen on SoundCloud
           </a>
+
         </div>
 
       </div>
@@ -509,22 +576,22 @@
       <div class="social">
 
         <a href="https://www.instagram.com/armin_alcaponm/"
-           target="_blank" rel="noopener">Instagram</a>
+           target="_blank" rel="noopener noreferrer">Instagram</a>
 
         <a href="https://t.me/Rapcapon"
-           target="_blank" rel="noopener">Telegram</a>
+           target="_blank" rel="noopener noreferrer">Telegram</a>
 
         <a href="https://soundcloud.com/armin-hamrang"
-           target="_blank" rel="noopener">SoundCloud</a>
+           target="_blank" rel="noopener noreferrer">SoundCloud</a>
 
         <a href="https://arminalcapon.bandcamp.com/"
-           target="_blank" rel="noopener">Bandcamp</a>
+           target="_blank" rel="noopener noreferrer">Bandcamp</a>
 
         <a href="https://www.discogs.com/artist/18780962-ARMIN-ALCAPON"
-           target="_blank" rel="noopener">Discogs</a>
+           target="_blank" rel="noopener noreferrer">Discogs</a>
 
         <a href="https://musicbrainz.org/artist/59979d17-134b-4ad3-93bd-fe9bffb43608"
-           target="_blank" rel="noopener">MusicBrainz</a>
+           target="_blank" rel="noopener noreferrer">MusicBrainz</a>
 
       </div>
     </div>
@@ -537,6 +604,8 @@
     © 2027 ARMIN ALCAPON — Official Website
     <br>
     Armin Hamrang | آرمین همرنگ
+    <br>
+    تمام حقوق محفوظ است.
   </div>
 </footer>
 
